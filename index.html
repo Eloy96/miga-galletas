@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf4e7">
+  <meta name="description" content="Descubre las galletas artesanales de Miga. Gira cada sabor, conoce sus ingredientes y arma tu bolsa.">
+  <title>Miga — Galletas artesanales</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="commerce.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="productos.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="payments.js"></script>
+  <script defer src="commerce.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="cookie" viewBox="0 0 48 48"><path d="M43.4 24.9c-6.2.2-10.1-3.1-10.3-8.6-5.7.9-10.7-3.9-10.6-10.8C12.6 4.8 4.6 12.9 4.1 22.4 3.4 33.5 10.6 42 21.2 43.5c10.9 1.6 21-6.2 22.2-18.6Z" fill="#eba66b" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="m15.2 14.5 2.4-.6 1.2 2.6-2.1 1.4-2-1.5zm-4 10.5 1.9-1 2.3 2-1.4 2.7-2.6-.4zm14.2-2.3 2.5.5.2 2.7-2.7 1.2-1.5-2.2zm-7 10.5 2.5-.9 1.3 2.5-1.9 1.9-2.5-1.2zm14-3.6 2.2.5.5 2.7-2.5.9-1.6-2z" fill="currentColor"/><circle cx="32" cy="7.2" r="2.3" fill="#e98745" stroke="currentColor" stroke-width="1.2"/><circle cx="41" cy="15" r="1.6" fill="currentColor"/></symbol>
+      <symbol id="bag" viewBox="0 0 24 24"><path d="m5.6 7.8-1 12.5h14.8l-1-12.5H5.6Zm3.1.5V6a3.3 3.3 0 0 1 6.6 0v2.3" /></symbol>
+      <symbol id="wheat" viewBox="0 0 24 24"><path d="M4 20 19 5M8.2 16C4 16 3.2 12.4 3.7 9.7c3.4.2 5.8 2.3 4.5 6.3Zm3.7-3.7c-2.4-2.6-2-5.6-.8-7.3 2.8 1.5 3.8 4.1.8 7.3ZM15.5 9c-.2-3.8 2-6.1 5.4-6.4-.1 3.5-2 6-5.4 6.4Zm-5.9 6.9c3.7.5 5.7-.5 7.4-3.2-3.8-.9-6.3.4-7.4 3.2Z"/></symbol>
+      <symbol id="rotate" viewBox="0 0 24 24"><path d="M6 7.5C3.6 8.6 2 10.2 2 12c0 3.2 4.5 5.5 10 5.5s10-2.3 10-5.5c0-2.8-3.5-5.1-8.3-5.5m2.3-2.3-2.7 2.4 2.6 2.6"/><path d="M8 11.9h.1M12 11.9h.1M16 11.9h.1"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="spark" viewBox="0 0 24 24"><path d="M12 .6c1.1 7.6 3.8 10.3 11.4 11.4-7.6 1.1-10.3 3.8-11.4 11.4C10.9 15.8 8.2 13.1.6 12 8.2 10.9 10.9 8.2 12 .6Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#galletas">Saltar al catálogo</a>
+  <header class="topbar">
+    <div class="wrap nav-layout">
+      <a class="brand" href="#inicio" aria-label="Miga, inicio"><svg class="brand-cookie" aria-hidden="true"><use href="#cookie"/></svg><span>miga<span class="brand-period">.</span></span></a>
+      <nav aria-label="Principal" id="main-nav">
+        <a class="nav-active" href="#galletas">Las galletas</a><a href="#horno">Nuestro horno</a><a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="nav-actions"><button class="bag-button" id="bag-button"><svg class="ico"><use href="#bag"/></svg><span>Mi bolsa</span><span class="bag-count" id="bag-count">0</span></button>
+      <button class="menu-button" id="menu-button" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú"><svg class="ico"><use href="#menu"/></svg></button></div>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="eyeline"></span> GALLETAS ARTESANALES</p>
+          <h1 id="hero-title">Galletas de<br><em>otro mundo.</em></h1>
+          <p class="hero-description">Doraditas por fuera, suaves por dentro y con trozos generosos en cada mordida.</p>
+          <div class="hero-actions"><a class="primary" href="#galletas"><svg class="ico"><use href="#grid"/></svg>Explorar galletas</a><a class="text-link" href="#horno">Nuestro horno</a></div>
+        </div>
+        <div class="showcase" id="showcase" role="region" aria-label="Explorador de sabores en tres dimensiones">
+          <div class="warm-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="stage-shadow"></div>
+          <div class="baker-seal" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><path class="seal-edge" id="seal-edge"/><defs><path id="seal-ring" d="M60,60m-38,0a38,38 0 1,1 76,0a38,38 0 1,1 -76,0"/></defs><text class="seal-type"><textPath href="#seal-ring" textLength="238">HECHAS A MANO · HECHAS A MANO · </textPath></text><g transform="translate(41 40) rotate(-12 19 20)"><use href="#cookie" width="39" height="39"/></g></svg>
+          </div>
+          <div class="cookie-space" id="cookie-space" tabindex="0" role="group" aria-label="Galleta interactiva. Arrastra o usa las flechas del teclado para girarla. Pulsa Inicio para restablecer.">
+            <div class="floating-cookie"><div class="cookie-turn" id="cookie-turn"><img id="hero-cookie" src="assets/classic.webp" alt="Galleta Choco Chunk" draggable="false" fetchpriority="high"></div></div>
+          </div>
+          <div class="crumb-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <svg class="accent-spark spark-one" aria-hidden="true"><use href="#spark"/></svg><svg class="accent-spark spark-two" aria-hidden="true"><use href="#spark"/></svg>
+          <div class="stage-bottom">
+            <span class="drag-label"><svg class="ico"><use href="#rotate"/></svg>Arrastra para girar</span>
+            <div class="flavor-switch"><button id="flavor-prev" aria-label="Sabor anterior"><svg class="ico"><use href="#chev"/></svg></button><span id="hero-flavor" aria-live="polite">Choco Chunk</span><button id="flavor-next" aria-label="Siguiente sabor"><svg class="ico"><use href="#chev"/></svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="bake-band"><div class="band-track" id="band-track"></div></div>
+    <section class="shop wrap" id="galletas" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div><p class="eyebrow section-eyebrow"><span class="eyeline"></span> EL MOSTRADOR</p><h2 id="catalog-title">Nuestras galletas<span class="title-dot">.</span></h2></div>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar galletas por categoría"></div>
+      </div>
+      <div class="product-grid" id="product-grid"></div><p class="currency-note">Precios por pieza en pesos mexicanos (MXN).</p>
+    </section>
+    <section class="bakery wrap" id="horno" aria-labelledby="bakery-title">
+      <div class="bakery-art" aria-hidden="true"><span class="bakery-halo"></span><img src="assets/cacao.webp" class="bakery-back" alt="" loading="lazy"><img src="assets/classic.webp" class="bakery-front" alt="" loading="lazy"><svg class="bakery-spark"><use href="#spark"/></svg></div>
+      <div class="bakery-text"><p class="eyebrow section-eyebrow"><span class="eyeline"></span> NUESTRO HORNO</p><h2 id="bakery-title">Hasta la <em>última miga.</em></h2><p>Todo empieza con una masa de mantequilla y una buena razón para encender el horno. Nos gustan los bordes tostados, el centro tierno y los pedazos de chocolate que se ven desde lejos.</p><a class="text-link" href="#galletas">Elegir mi sabor</a></div>
+    </section>
+    <section class="faq wrap" id="preguntas" aria-labelledby="faq-title">
+      <div><p class="eyebrow section-eyebrow"><span class="eyeline"></span> ANTES DE PEDIR</p><h2 id="faq-title">Preguntas<br><em>frecuentes.</em></h2></div>
+      <div class="faq-list">
+        <details><summary>¿Qué ingredientes lleva cada sabor?<svg class="ico"><use href="#plus"/></svg></summary><p>Abre la ficha de la galleta para ver su peso, los ingredientes de la receta y sus alérgenos.</p></details>
+        <details><summary>¿Puedo combinar diferentes sabores?<svg class="ico"><use href="#plus"/></svg></summary><p>Sí. Agrega las piezas que quieras de cada sabor y ajusta las cantidades desde tu bolsa antes de finalizar el pedido.</p></details>
+        <details><summary><span id="payment-question">¿Cómo pruebo el proceso de compra?</span><svg class="ico"><use href="#plus"/></svg></summary><p id="payment-answer">Agrega una galleta, abre «Mi bolsa» y continúa al pago de prueba. Puedes revisar el total y confirmar un pedido de ejemplo sin usar una tarjeta bancaria.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#inicio" aria-label="Miga, volver al inicio"><svg class="brand-cookie" aria-hidden="true"><use href="#cookie"/></svg><span>miga<span class="brand-period">.</span></span></a><span>Galletas artesanales</span><button class="admin-link" id="manage">Gestionar catálogo</button></div></footer>
+</body>
+</html>
